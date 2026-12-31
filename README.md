@@ -6,7 +6,7 @@ Trigger and watch Cloudflare deploys from Sanity Studio. Supports **Workers Buil
 - Build history with commit message, branch, hash, author, duration and a link to the Cloudflare dashboard
 - Cancel a running Workers build
 - Add, edit and delete deployments from the Studio, or define them in the Studio config (shown locked)
-- Works with Sanity Studio v4, v5 and v6 (`@sanity/ui` v4)
+- Works with Sanity Studio v6 and v7 (`@sanity/ui` v4)
 
 ![Deployments overview: a Workers deployment with its branch, build trigger, status and Deploy button](https://raw.githubusercontent.com/Trafik-Plus/sanity-plugin-cloudflare-deploy/main/docs/overview.jpg)
 

@@ -25,18 +25,17 @@
   "exports": {
     ".": {
       "source": "./src/index.ts",
-      "import": "./dist/index.js",
       "default": "./dist/index.js"
     },
     "./proxy": {
       "source": "./src/proxy.ts",
-      "import": "./dist/proxy.js",
       "default": "./dist/proxy.js"
     },
     "./package.json": "./package.json"
   },
-  "main": "dist/index.js",
-  "types": "dist/index.d.ts",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
   "typesVersions": {
     "*": {
       "proxy": [
@@ -49,7 +48,7 @@
     "src"
   ],
   "scripts": {
-    "build": "pkg-utils build --strict --check --clean",
+    "build": "pkg-utils build --strict --clean",
     "prepare": "npm run build",
     "typecheck": "tsc --noEmit",
     "test": "node --test --experimental-strip-types test/*.test.ts",
@@ -60,23 +59,28 @@
     "@sanity/ui": "^4.2.0"
   },
   "devDependencies": {
-    "@sanity/pkg-utils": "^10.0.0",
+    "@sanity/pkg-utils": "^14.3.8",
     "@types/react": "^19.1.0",
-    "react": "^19.1.0",
-    "react-dom": "^19.1.0",
-    "sanity": "^6.0.0",
-    "styled-components": "^6.1.0",
-    "typescript": "^5.8.0"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^7.1.0",
+    "styled-components": "^6.7.0",
+    "typescript": "^6.0.3"
   },
   "peerDependencies": {
-    "react": "^18.3 || ^19",
-    "sanity": "^4 || ^5 || ^6"
+    "react": "^19.2.2",
+    "sanity": "^6.27.0 || ^7.0.0"
   },
   "engines": {
-    "node": ">=20.19"
+    "node": ">=22.12"
   },
   "browserslist": "extends @sanity/browserslist-config",
   "publishConfig": {
-    "access": "public"
+    "access": "public",
+    "exports": {
+      ".": "./dist/index.js",
+      "./proxy": "./dist/proxy.js",
+      "./package.json": "./package.json"
+    }
   }
 }
