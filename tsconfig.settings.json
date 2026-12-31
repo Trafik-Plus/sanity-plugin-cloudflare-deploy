@@ -1,8 +1,8 @@
 {
   "compilerOptions": {
-    "moduleResolution": "bundler",
+    "moduleResolution": "Bundler",
     "target": "es2022",
-    "module": "esnext",
+    "module": "ESNext",
     "lib": ["DOM", "DOM.Iterable", "ES2022"],
     "esModuleInterop": true,
     "strict": true,
